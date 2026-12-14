@@ -1,3 +1,6 @@
 .DS_Store
-.idea/, *.iml
-.env, *.env
+.idea/
+*.iml
+.env
+*.env
+.vscode/

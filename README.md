@@ -1,5 +1,16 @@
-Spaghetti player
+# Spaghetti player
 
-selfhosted player for cloud connection to my flac library, because other services are bums with subscribtions
+self-hosted player for cloud connection to my flac library, because other services are bums with subscriptions
 
-stack: java, flutter, spring boot, speing security
+## stack
+- java
+- flutter
+- spring boot
+- spring security
+- PostgreSQL
+- Docker
+
+# Structure
+
+- app/ -> local client
+- backend/ -> spring backend services

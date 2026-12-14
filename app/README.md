@@ -1,0 +1,1 @@
+client interface for spaghetti player

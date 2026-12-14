@@ -10,7 +10,7 @@ self-hosted player for cloud connection to my flac library, because other servic
 - PostgreSQL
 - Docker
 
-# Structure
+## Structure
 
 - app/ -> local client
 - backend/ -> spring backend services
